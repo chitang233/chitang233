@@ -16,7 +16,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-shell script   0 secs                █████████████████████████   100.00 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
